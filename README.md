@@ -1,0 +1,1 @@
+This will contain all the course materials for the TypeScript course.
