@@ -1,0 +1,24 @@
+{
+  "name": "typescript-course",
+  "version": "1.0.0",
+  "description": "This will contain all the course materials for the TypeScript course.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gyanasluitel/typescript-course.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gyanasluitel/typescript-course/issues"
+  },
+  "homepage": "https://github.com/gyanasluitel/typescript-course#readme",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
