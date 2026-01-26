@@ -1,0 +1,2 @@
+// Create a User type. Add relevant properties with appropriate types (e.g, firstName, lastName, age, email, isActive), etc.
+// Then write a function that takes a User object as a parameter and console.logs their information.
