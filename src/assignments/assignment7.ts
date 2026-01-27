@@ -1,8 +1,8 @@
 // Fix the following function
 
-function formatValue(value: string | number) {
-    return value.toUpperCase();
-}
+// function formatValue(value: string | number) {
+//     return value.toUpperCase();
+// }
 
-formatValue("hello");
-formatValue(123);
+// formatValue("hello");
+// formatValue(123);

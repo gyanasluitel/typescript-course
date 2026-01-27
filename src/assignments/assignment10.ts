@@ -4,6 +4,6 @@
 // Handle missing data safely
 // Use optional chaining to access nested properties safely
 
-function getUsername(user) {
-    return user.profile.name;
-}
+// function getUsername(user) {
+//     return user.profile.name;
+// }
